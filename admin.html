@@ -1,0 +1,5 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#070707"><link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="style.css"><meta name="robots" content="noindex"><title>Painel | Barbearia Vikings</title></head><body>
+<main><h1>Painel Vikings</h1><p id="error" class="err" role="alert"></p>
+<form id="login"><input id="email" type="email" placeholder="E-mail" required autocomplete="username"><input id="pass" type="password" placeholder="Senha" required autocomplete="current-password"><button class="gold">Entrar</button></form>
+<div id="panel" class="hidden"><nav class="row"><button data-tab="agenda">Agenda</button><button data-tab="block">Bloqueios</button><button data-tab="serv">Serviços</button><button data-tab="hours">Horários</button><button id="logout">Sair</button></nav><div id="view"></div></div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="common.js"></script><script src="admin.js"></script></body></html>
